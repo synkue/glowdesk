@@ -1,0 +1,14 @@
+.git
+.gitignore
+*.md
+docs/
+deploy/.env
+backend/application-local.yml
+backend/config/application-local.yml
+backend/target
+backend/uploads
+frontend/node_modules
+frontend/dist
+frontend/.vite
+.env
+*.log

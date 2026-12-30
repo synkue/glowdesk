@@ -1,0 +1,27 @@
+# ===== 敏感配置（禁止提交）=====
+.env
+backend/application-local.yml
+backend/config/application-local.yml
+frontend/.env.local
+*.pem
+*.key
+
+# ===== 构建产物与依赖 =====
+backend/target/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+test-results/
+playwright-report/
+*.log
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ===== 本地临时 =====
+scripts/.local/
