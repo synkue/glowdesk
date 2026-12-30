@@ -45,7 +45,7 @@ public interface PlatformMapper {
     @Select("SELECT COALESCE(SUM(balance), 0) FROM mem_card WHERE status = 'ACTIVE'")
     BigDecimal sumBalance();
 
-    @Select("SELECT p.plan_name AS name, COUNT(t.id) AS value FROM ten_plan p " +
+    @Select("SELECT p.plan_name AS \"planName\", COUNT(t.id) AS \"count\" FROM ten_plan p " +
             "LEFT JOIN ten_tenant t ON t.plan_id = p.id AND t.deleted = FALSE " +
             "GROUP BY p.id, p.plan_name, p.sort_order ORDER BY p.sort_order")
     List<Map<String, Object>> planDistribution();
